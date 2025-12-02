@@ -14,3 +14,4 @@ GROUP BY
   country
 ORDER BY
   total_precipitation DESC;
+  
